@@ -101,6 +101,27 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
     - Associated Private Subnet 1 and Private Subnet 2 with Route tables-Private.
     - Associated Public Subnet 1 and Public Subnet 2 with Route tables-Public.
     - Configured 0.0.0.0/0 to igw-023a1b59dc4e0641e in Route tables-Public and to nat-0f58e90c67954b46d in Route tables-Private.
+ 
+      ## 6. Security Groups Creation and Configuration
+      
+      <img width="1917" height="921" alt="19 EC2 Security Group" src="https://github.com/user-attachments/assets/8f872966-c69c-46a7-a7d0-90621330a47b" />
+
+      <img width="1917" height="921" alt="20 RDS Security Group" src="https://github.com/user-attachments/assets/5c5d45d8-4529-4017-93c0-aa3d7fa4ac4f" />
+
+      <img width="1916" height="920" alt="21 Lambda Security Group" src="https://github.com/user-attachments/assets/3138d410-11a4-4f22-89a5-b97a138247d9" />
+
+      <img width="1917" height="917" alt="22 Final-Security Groups" src="https://github.com/user-attachments/assets/834627f9-66ee-47db-8752-2b43cd41c837" />
+
+  -  Created EC2 Security Group (Test-EC2 Security Group, ID sg-0be2b9d3928534b7a) in Project4-VPC (vpc-04028e4111ee131a2)
+     with All traffic inbound allowed from 0.0.0.0/0 (Anywhere-IPv4).
+  - Created RDS Security Group (Test-RDS Security Group, ID sg-018f68aab5fc65541) in Project4-VPC with All traffic inbound allowed from 0.0.0.0/0 (Anywhere-IPv4).
+  - Created Lambda Security Group (Test-Lambda Security Group, ID sg-0d7d38ed95dae4dbf) in Project4-VPC with no initial inbound rules and All traffic outbound rule set to Custom.
+  - Kept the default VPC security group (sg-0ada1583d4c9349c7) associated with Project4-VPC alongside the custom security groups.
+  - Verified all four security groups in the AWS Mumbai (ap-south-1) VPC Security Groups console after successful creation.
+
+
+
+
 
   
 
