@@ -81,6 +81,34 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
   - Selected Zonal Availability Mode and deployed the NAT Gateway in Public Subnet 1.
   - Allocated an Elastic IP address (35.154.59.133) for the NAT Gateway.
   -  Successfully created the NAT Gateway and verified its configuration in the AWS VPC Console.
+ 
+    ## 5. Route Table Creation and Configuration
+
+  <img width="1917" height="906" alt="13 Route tables-Public" src="https://github.com/user-attachments/assets/9765e7df-6733-4407-a201-db4c6d4db6ab" />
+
+  <img width="1917" height="915" alt="14 Final Route- Table" src="https://github.com/user-attachments/assets/bd9338f2-64b4-4311-8ecf-cbebbd3ee2d4" />
+
+  <img width="1917" height="916" alt="15 subnet associations" src="https://github.com/user-attachments/assets/3da755cf-b6d0-4397-bf2d-1b52bdc2728b" />
+
+  <img width="1917" height="912" alt="16 subnet associations" src="https://github.com/user-attachments/assets/197c81b6-dc06-4353-a362-aea820957af3" />
+
+  <img width="1917" height="911" alt="17 Edit routes" src="https://github.com/user-attachments/assets/76d55685-0d28-415d-bc87-c2d51df6bbfa" />
+
+  <img width="1917" height="910" alt="18 Edit routes" src="https://github.com/user-attachments/assets/a89e172a-14f5-41ce-803e-0139a6e860f0" />
+
+    - Created Route tables-Public inside Project4-VPC (vpc-04028e4111ee131a2) in the AWS Mumbai region.
+    - Verified Route tables-Private (rtb-04943b3dda1b8c9c1) and Route tables-Public (rtb-033f2765b8292ae03) in the Route tables console.
+    - Associated Private Subnet 1 and Private Subnet 2 with Route tables-Private.
+    - Associated Public Subnet 1 and Public Subnet 2 with Route tables-Public.
+    - Configured 0.0.0.0/0 to igw-023a1b59dc4e0641e in Route tables-Public and to nat-0f58e90c67954b46d in Route tables-Private.
+
+  
+
+
+
+
+
+
 
   
 
