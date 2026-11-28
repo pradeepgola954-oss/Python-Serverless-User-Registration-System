@@ -44,15 +44,22 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 
   ## Subnet Creation and Configuration
   
-  <img width="1917" height="916" alt="7 Final-Subnets" src="https://github.com/user-attachments/assets/87adaf40-d000-4d7e-8785-1d3f0bf8239c" />
-  
-<img width="1917" height="916" alt="6 Private Subnet 2" src="https://github.com/user-attachments/assets/fc725f34-0bed-40e1-89d5-757abf7478d4" />
+<img width="1917" height="916" alt="6 Private Subnet 2" src="https://github.com/user-attachments/assets/73795129-1a0e-4745-bd3d-f60e2a2b32d1" />
 
-<img width="1917" height="920" alt="5 Private Subnet 1" src="https://github.com/user-attachments/assets/5727f459-d402-4014-9722-9d87bbc5642c" />
+<img width="1917" height="920" alt="5 Private Subnet 1" src="https://github.com/user-attachments/assets/d8ca6656-aea5-46ad-8893-e5d2b1e50245" />
 
-<img width="1917" height="917" alt="4  Public Subnet 2" src="https://github.com/user-attachments/assets/c6b121a9-2d1b-4804-8f1e-a6b6f30c4833" />
+<img width="1917" height="917" alt="4  Public Subnet 2" src="https://github.com/user-attachments/assets/a80782e3-712c-4d1d-a039-94a6f32405ea" />
 
-<img width="1916" height="911" alt="3  Public Subnet 1" src="https://github.com/user-attachments/assets/08ff4034-d009-4401-b58f-2729326f6e9a" />
+<img width="1916" height="911" alt="3  Public Subnet 1" src="https://github.com/user-attachments/assets/85a3939c-43be-46b4-bcca-4ffb7a7e9fa3" />
+
+ ![Alt](<img width="1917" height="916" alt="7 Final-Subnets" src="https://github.com/user-attachments/assets/dc1a3c88-8215-4718-b0ee-fce86670f2bb" />) 
+
+- Created four subnets within the Project4-VPC using the IPv4 CIDR block 192.168.0.0/24.
+- Configured two Public Subnets: Public Subnet 1 and Public Subnet 2.
+- Configured two Private Subnets: Private Subnet 1 and Private Subnet 2.
+- Distributed the subnets across two Availability Zones (ap-south-1a and ap-south-1b) for better availability.
+- Successfully created and verified all four subnets with separate /26 CIDR blocks.
+
 
 
 
