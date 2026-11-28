@@ -184,6 +184,22 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
            - Created a General purpose S3 bucket named pradeep-project4-profile-images-2026 in the AWS Mumbai (ap-south-1) region using Global namespace.
            - Created a second General purpose S3 bucket named pradeep-project4-website-files-2026 in the ap-south-1 region using Global namespace.
            - Verified both buckets in the Amazon S3 console with creation timestamps on November 24, 2026.
+         
+          ##  12.IAM Role Creation and Configuration
+
+          <img width="1917" height="912" alt="37 IAM Role" src="https://github.com/user-attachments/assets/3228fd5a-a930-4f24-8956-dccbfa61d451" />
+
+          <img width="1917" height="906" alt="38 IAM Role" src="https://github.com/user-attachments/assets/eb27f385-3909-442d-8454-c430a6e7f90b" />
+
+          <img width="1917" height="922" alt="39 IAM Role" src="https://github.com/user-attachments/assets/5c1fa644-7699-4ca7-a5ce-bc809d4ce424" />
+
+          - Selected AWS service as the trusted entity type and Lambda as the use case in IAM.
+          - Named the role Project-X-IAM-Role with description IAM Role for Serverless User Registration System and trust policy allowing lambda.amazonaws.com (sts:AssumeRole).
+          - Attached **7 AWS managed policies** (`AmazonRDSFullAccess`, `AmazonS3FullAccess`, `AmazonSNSFullAccess`, `AmazonVPCFullAccess`, `AWSDeepLensLambdaFunctionAccessPolicy`, `AWSLambdaBasicExecutionRole`, and `SecretsManagerReadWrite`).
+          - Verified the role (arn:aws:iam::368810794813:role/Project-X-IAM-Role) and its permissions in the IAM console.
+
+
+
 
           
 
