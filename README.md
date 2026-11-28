@@ -143,7 +143,18 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
    - Named the DB instance identifier RDS-MySQL-Databases (rds-mysql-databases in lowercase).
    - Configured Self managed credentials with master username admin and a strong master password.
    - Launched the instance on db.m5.large (MySQL Community) in the Mumbai region (ap-south-1b) and
-     checked the summary and connectivity status.   
+     checked the summary and connectivity status.
+
+     ## 9. EC2 Instance Creation
+     
+     <img width="1917" height="917" alt="28 EC2 instance" src="https://github.com/user-attachments/assets/0ca139f4-9b79-48ba-bd58-3413a302e9ac" />
+
+     <img width="1917" height="913" alt="29 EC2 instance" src="https://github.com/user-attachments/assets/749a8570-e74d-44cb-934c-640a673d3bda" />
+
+       - Named the instance EC2 instance and selected Amazon Linux (ami-0593d733c2fc5bd2e) in the AWS Mumbai (ap-south-1) region.
+       - Configured instance type t3.micro, EC2 Security Group, and 8 GiB root storage.
+       - Launched the instance in ap-south-1a (i-0e229a1ac35aa1819) and reached Running state.
+       - Verified Public IPv4 13.233.132.38 and Private IPv4 192.168.0.169 in the EC2 console.
 
   
 
