@@ -30,7 +30,7 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 
 # AWS Cloud Infrastructure and Technologies Utilized
 
-## VPC Creation
+## 1.VPC Creation
 
 <img width="1902" height="906" alt="1 Project 4-VPC" src="https://github.com/user-attachments/assets/2373ae73-c6d3-416b-986f-77ebfcf36dee" />
 
@@ -42,7 +42,7 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 - Disabled IPv6 CIDR block allocation.
 - Kept the tenancy as Default and VPC encryption control as None.
 
-  ## Subnet Creation and Configuration
+  ## 2.Subnet Creation and Configuration
   
 <img width="1917" height="916" alt="6 Private Subnet 2" src="https://github.com/user-attachments/assets/73795129-1a0e-4745-bd3d-f60e2a2b32d1" />
 
@@ -52,7 +52,7 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 
 <img width="1916" height="911" alt="3  Public Subnet 1" src="https://github.com/user-attachments/assets/85a3939c-43be-46b4-bcca-4ffb7a7e9fa3" />
 
- ![Alt](<img width="1917" height="916" alt="7 Final-Subnets" src="https://github.com/user-attachments/assets/dc1a3c88-8215-4718-b0ee-fce86670f2bb" />) 
+<img width="1917" height="916" alt="7 Final-Subnets" src="https://github.com/user-attachments/assets/dc1a3c88-8215-4718-b0ee-fce86670f2bb" />
 
 - Created four subnets within the Project4-VPC using the IPv4 CIDR block 192.168.0.0/24.
 - Configured two Public Subnets: Public Subnet 1 and Public Subnet 2.
