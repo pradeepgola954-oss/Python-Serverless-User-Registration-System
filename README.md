@@ -42,6 +42,19 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 - Disabled IPv6 CIDR block allocation.
 - Kept the tenancy as Default and VPC encryption control as None.
 
+  ## Subnet Creation and Configuration
+  
+  <img width="1917" height="916" alt="7 Final-Subnets" src="https://github.com/user-attachments/assets/87adaf40-d000-4d7e-8785-1d3f0bf8239c" />
+  
+<img width="1917" height="916" alt="6 Private Subnet 2" src="https://github.com/user-attachments/assets/fc725f34-0bed-40e1-89d5-757abf7478d4" />
+
+<img width="1917" height="920" alt="5 Private Subnet 1" src="https://github.com/user-attachments/assets/5727f459-d402-4014-9722-9d87bbc5642c" />
+
+<img width="1917" height="917" alt="4  Public Subnet 2" src="https://github.com/user-attachments/assets/c6b121a9-2d1b-4804-8f1e-a6b6f30c4833" />
+
+<img width="1916" height="911" alt="3  Public Subnet 1" src="https://github.com/user-attachments/assets/08ff4034-d009-4401-b58f-2729326f6e9a" />
+
+
 
 
 
