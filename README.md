@@ -13,3 +13,19 @@ To develop a Python-based serverless application using AWS Lambda and API Gatewa
 # Image Storage
 To upload and store user profile pictures securely in Amazon S3. Each image is stored with a unique URL for easy access.
 
+# Database Management
+To store and manage user registration details, including name and email, in Amazon RDS MySQL. PyMySQL is used for database connectivity.
+
+# Security
+To protect database credentials using AWS Secrets Manager. IAM roles and Security Groups help secure access to AWS resources.
+
+# Email Notifications
+To integrate Amazon SNS for sending email notifications after successful user registration.
+
+# Scalability
+To build a scalable application using AWS managed services. Lambda automatically handles incoming requests based on application demand.
+
+# Cost Efficiency
+To reduce infrastructure management costs by using serverless AWS services. Resources are utilized based on actual application requirements.
+
+
