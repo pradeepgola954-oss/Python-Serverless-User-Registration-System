@@ -28,4 +28,8 @@ To build a scalable application using AWS managed services. Lambda automatically
 # Cost Efficiency
 To reduce infrastructure management costs by using serverless AWS services. Resources are utilized based on actual application requirements.
 
+## AWS Cloud Infrastructure and Technologies Utilized
+
+
+
 
