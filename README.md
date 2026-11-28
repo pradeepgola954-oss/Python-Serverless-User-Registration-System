@@ -7,7 +7,7 @@ Serverless Web Application with AWS S3, RDS MySQL and SNS Integration
 
 <img width="1536" height="1024" alt="AWS Serverless Project Architecture" src="https://github.com/user-attachments/assets/7db1a93d-bb4d-4613-988b-8ff62da5cb4d" />
 
-## Serverless Architecture
+# Serverless Architecture
 To develop a Python-based serverless application using AWS Lambda and API Gateway. It processes user registration requests without requiring server management.
 
 ##Image Storage
@@ -30,9 +30,20 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 
 # AWS Cloud Infrastructure and Technologies Utilized
 
+##VPC Creation
+
 <img width="1902" height="906" alt="1 Project 4-VPC" src="https://github.com/user-attachments/assets/2373ae73-c6d3-416b-986f-77ebfcf36dee" />
 
 <img width="1917" height="910" alt="2 Project 4-VPC" src="https://github.com/user-attachments/assets/12672df0-8a69-406d-ac3b-5a3393787829" />
+
+- Created a Virtual Private Cloud (VPC) named Project4-VPC in the AWS Mumbai Region.
+- Configured the IPv4 CIDR block as 192.168.0.0/24.
+- Selected manual IPv4 CIDR configuration for network addressing.
+- Disabled IPv6 CIDR block allocation.
+- Kept the tenancy as Default and VPC encryption control as None.
+
+
+
 
 
 
