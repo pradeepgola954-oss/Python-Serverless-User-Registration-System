@@ -60,7 +60,7 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 - Distributed the subnets across two Availability Zones (ap-south-1a and ap-south-1b) for better availability.
 - Successfully created and verified all four subnets with separate /26 CIDR blocks.
 
-## Internet Gateway Creation and Configuration
+## 3. Internet Gateway Creation and Configuration
 
 <img width="1916" height="913" alt="8 Internet Gateway" src="https://github.com/user-attachments/assets/3dd88973-ce85-4f54-9978-8a78acb7b831" />
 
@@ -70,6 +70,21 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 - Selected the newly created Internet Gateway for the Project4-VPC.
 - Configured the Internet Gateway to connect the VPC with the public internet.
 - Selected Project4-VPC (VPC ID: vpc-04028e4111ee131a2) for attachment.
+
+  ## 4. NAT Gateway Creation and Configuration
+  
+  <img width="1915" height="918" alt="11  NAT gateway" src="https://github.com/user-attachments/assets/e4645d57-ee23-4e62-9bc8-7f7ba74e8faf" />
+
+  <img width="1917" height="913" alt="12 NAT gateway" src="https://github.com/user-attachments/assets/f8fd2efc-4a8a-466e-a3ff-d29bdd83c8e5" />
+
+  - Created a NAT Gateway named NAT gateway within the Project4-VPC.
+  - Selected Zonal Availability Mode and deployed the NAT Gateway in Public Subnet 1.
+  - Allocated an Elastic IP address (35.154.59.133) for the NAT Gateway.
+  -  Successfully created the NAT Gateway and verified its configuration in the AWS VPC Console.
+
+  
+
+
 
 
 
