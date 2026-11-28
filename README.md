@@ -118,6 +118,22 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
   - Created Lambda Security Group (Test-Lambda Security Group, ID sg-0d7d38ed95dae4dbf) in Project4-VPC with no initial inbound rules and All traffic outbound rule set to Custom.
   - Kept the default VPC security group (sg-0ada1583d4c9349c7) associated with Project4-VPC alongside the custom security groups.
   - Verified all four security groups in the AWS Mumbai (ap-south-1) VPC Security Groups console after successful creation.
+ 
+
+## 7. RDS Subnet Group Creation
+
+<img width="1917" height="917" alt="23   RDS Subnet Group" src="https://github.com/user-attachments/assets/a625cd60-a16d-47be-8441-bb6687aebd27" />
+
+<img width="1916" height="920" alt="24 Subnet group details" src="https://github.com/user-attachments/assets/ed899eb1-9266-4e12-9a94-108509de7614" />
+
+ - Created DB subnet group rds subnet group (Test- RDS Subnet Group) in Project4-VPC (vpc-04028e4111ee131a2) in Mumbai (ap-south-1).
+ - Selected ap-south-1a and ap-south-1b Availability Zones.
+ - Added Private Subnet 1 (192.168.0.128/26) and Private Subnet 2 (192.168.0.192/26).
+ - Verified IPv4 subnet group details after creation.
+
+
+
+
 
 
 
