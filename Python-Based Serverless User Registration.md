@@ -1,4 +1,4 @@
-## Amazon SNS Topic and Email Subscription Configuration
+## 12. Amazon SNS Topic and Email Subscription Configuration
 
 <img width="1917" height="908" alt="40 SNS" src="https://github.com/user-attachments/assets/a7fb966d-0158-4511-bf73-150e4e144c99" />
 
