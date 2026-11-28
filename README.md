@@ -155,6 +155,28 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
        - Configured instance type t3.micro, EC2 Security Group, and 8 GiB root storage.
        - Launched the instance in ap-south-1a (i-0e229a1ac35aa1819) and reached Running state.
        - Verified Public IPv4 13.233.132.38 and Private IPv4 192.168.0.169 in the EC2 console.
+    
+         ## 10. RDS Database Connection and Schema Setup via EC2
+
+         <img width="1917" height="1008" alt="30 Command" src="https://github.com/user-attachments/assets/5603dc9c-a263-476b-be21-c212e14c5564" />
+
+         <img width="1917" height="1020" alt="31 Command" src="https://github.com/user-attachments/assets/ca61d112-29f9-4fe1-b104-f42fe6af9c09" />
+
+         <img width="1917" height="1015" alt="35 Command" src="https://github.com/user-attachments/assets/a417a238-1369-49b1-acdc-539bdec4695d" />
+
+         <img width="1917" height="1022" alt="36 Command" src="https://github.com/user-attachments/assets/bff1d342-a840-4830-8093-aa735aec21c7" />
+
+        - Connected to the Amazon Linux 2023 EC2 instance via SSH using Key-Pair-Project.pem,
+         updated packages with sudo dnf update -y, and installed mariadb105 (10.5.29-MariaDB).
+        - Verified port 3306 reachability to the RDS endpoint (rds-mysql.c9yma44o4j4d.ap-south-1.rds.
+          amazonaws.com) using nc -vz and logged in with the admin user
+        - Created the PROJECT4_DB1 database, switched to it with USE PROJECT4_DB1;, and created the users table (id, name, email, image_url, created_at).
+        - Verified the users table using SHOW TABLES;, inserted a test record (Prince, pradeep@example.com, test.jpg), and confirmed the row with SELECT * FROM users;.
+          
+
+
+
+
 
   
 
