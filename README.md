@@ -60,6 +60,20 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
 - Distributed the subnets across two Availability Zones (ap-south-1a and ap-south-1b) for better availability.
 - Successfully created and verified all four subnets with separate /26 CIDR blocks.
 
+## Internet Gateway Creation and Configuration
+
+<img width="1916" height="913" alt="8 Internet Gateway" src="https://github.com/user-attachments/assets/3dd88973-ce85-4f54-9978-8a78acb7b831" />
+
+<img width="1908" height="907" alt="10 Internet Gateway" src="https://github.com/user-attachments/assets/74182b37-bacd-458a-9d1d-87f3c7b88f23" />
+
+- Created an Internet Gateway (IGW) named Internet Gateway in the AWS Mumbai Region.
+- Selected the newly created Internet Gateway for the Project4-VPC.
+- Configured the Internet Gateway to connect the VPC with the public internet.
+- Selected Project4-VPC (VPC ID: vpc-04028e4111ee131a2) for attachment.
+
+
+
+
 
 
 
