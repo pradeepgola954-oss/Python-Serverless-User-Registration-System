@@ -172,6 +172,24 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
           amazonaws.com) using nc -vz and logged in with the admin user
         - Created the PROJECT4_DB1 database, switched to it with USE PROJECT4_DB1;, and created the users table (id, name, email, image_url, created_at).
         - Verified the users table using SHOW TABLES;, inserted a test record (Prince, pradeep@example.com, test.jpg), and confirmed the row with SELECT * FROM users;.
+    
+          ## 11.S3 Buckets Creation
+
+          <img width="1917" height="966" alt="32 S3 Bucket" src="https://github.com/user-attachments/assets/38c26a0c-edb4-4945-a9dc-91d8dd0d460b" />
+
+          <img width="1917" height="907" alt="33 S3 Bucket" src="https://github.com/user-attachments/assets/4f729d42-68d7-4a6b-bc0b-fee76b82d052" />
+
+          <img width="1917" height="967" alt="34 S3 Bucket" src="https://github.com/user-attachments/assets/dd6ba0a9-f6fa-421b-bf09-79a29ea8ca24" />
+
+           - Created a General purpose S3 bucket named pradeep-project4-profile-images-2026 in the AWS Mumbai (ap-south-1) region using Global namespace.
+           - Created a second General purpose S3 bucket named pradeep-project4-website-files-2026 in the ap-south-1 region using Global namespace.
+           - Verified both buckets in the Amazon S3 console with creation timestamps on November 24, 2026.
+
+          
+
+
+
+          
           
 
 
