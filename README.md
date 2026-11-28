@@ -131,6 +131,25 @@ To reduce infrastructure management costs by using serverless AWS services. Reso
  - Added Private Subnet 1 (192.168.0.128/26) and Private Subnet 2 (192.168.0.192/26).
  - Verified IPv4 subnet group details after creation.
 
+  ## 8. RDS MySQL Database Creation
+
+  <img width="1917" height="906" alt="25 RDS-MySQL-Databases" src="https://github.com/user-attachments/assets/82307b59-1762-42d2-a0d6-b260b6d53118" />
+
+  <img width="1915" height="908" alt="26 RDS-MySQL-Databases" src="https://github.com/user-attachments/assets/17b9356f-9825-433e-99cd-cc99afcda13d" />
+
+  <img width="1902" height="916" alt="27 Final RDS" src="https://github.com/user-attachments/assets/ee2edc5b-0781-4322-833e-9bc1b0e94daf" />
+
+   - Selected MySQL as the database engine and chose Full configuration in Amazon RDS.
+   - Named the DB instance identifier RDS-MySQL-Databases (rds-mysql-databases in lowercase).
+   - Configured Self managed credentials with master username admin and a strong master password.
+   - Launched the instance on db.m5.large (MySQL Community) in the Mumbai region (ap-south-1b) and
+     checked the summary and connectivity status.   
+
+  
+
+
+
+
 
 
 
