@@ -77,6 +77,15 @@
 - **Fill Registration Form & Upload Image:** Entered test user details (`Prince Kumar` and `pradeep.test2026@gmail.com`), selected a profile picture (`photo.jpeg`), checked the confirmation box,   and clicked **Create Account**.
 - **Verify End-to-End Submission:** Confirmed successful registration (**Registration Successful! User ID: 5**) and form reset, validating the full workflow across **API Gateway, Lambda, S3, RDS    MySQL, and SNS**.
 
+# 18. Result
+## Amazon SNS Email Notification Verification
+
+<img width="1917" height="908" alt="59 Final-Test" src="https://github.com/user-attachments/assets/e4ca2db5-11fc-41f4-a893-6df630b5f0bc" />
+
+- **Receive Registration Alert:** Received the automated email notification with the subject **PROJECT4 - New User Registration** from Amazon SNS in Gmail.
+- 2. **Verify Notification Details:** Confirmed that the email body displayed the registered user's name (**Prince Kumar**), email address (**pradeep.test2026@gmail.com**), and generated User ID (**5**).
+- **Confirm End-to-End Alert Delivery:** Validated that the AWS Lambda function successfully published the registration event to the **SNS topic** upon form submission.
+ 
 
 
 
