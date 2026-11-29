@@ -93,6 +93,17 @@
   - **Connect to RDS Instance:** Connected to the Amazon RDS MySQL database (**CloudApp_PROJECT4_DB1**) via the EC2 bastion host.
   - **Query Users Table:** Executed the `SELECT * FROM users;` SQL query to inspect the stored registration records.
   -  **Verify Stored Record & S3 Path:** Confirmed that the user record (**ID: 5**, **Name: Prince Kumar**, **Email: pradeep.test2026@gmail.com**), S3 profile image path (`s3://cloudapp-project4-profile-images-2026/profiles/...`), and timestamp (`created_at`) were accurately saved.
+ 
+# Results and Discussion
+
+### 🚀 Performance Improvements
+The serverless architecture efficiently processes registration requests using API Gateway and Lambda. S3 and RDS provide reliable image and data storage, while SNS sends automated email notifications.
+
+### 💰 Cost Optimization
+AWS serverless services reduce infrastructure costs by eliminating the need for continuously running servers. Lambda charges are based on actual usage.
+
+### 🎯 Overall Results
+Successfully implemented an end-to-end serverless registration system with image uploads, database storage, and automated email notifications using AWS services.
 
 
  
