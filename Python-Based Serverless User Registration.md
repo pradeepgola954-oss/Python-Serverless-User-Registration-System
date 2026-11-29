@@ -65,6 +65,21 @@
 - Upload Frontend Files: Uploaded 3 frontend files (index.html, script.js, and style.css, totaling 18.4 KB) under the Project -4-Frontend/ folder and verified that all uploads succeeded.
 - Configure Public Read Policy: Added a JSON bucket policy (PublicReadForWebsite) allowing s3:GetObject access ("Principal": "*") on the bucket objects to serve the hosted website files publicly.
 
+## 17. Final Application Testing & Verification
+
+<img width="1920" height="1080" alt="56 Final-Test" src="https://github.com/user-attachments/assets/c29b42c5-8b28-4279-b00c-ad833e9b66ad" />
+
+<img width="1913" height="960" alt="57 Final-Test" src="https://github.com/user-attachments/assets/8f313023-fa34-4da9-b43a-48d8b9e51378" />
+
+<img width="1917" height="958" alt="58 Final-Test" src="https://github.com/user-attachments/assets/faa62ffe-d1eb-47cd-8643-445ce8ddb14e" />
+
+ **Access Hosted Frontend:** Opened the **Project4 — Python-Based Serverless Registration System** web interface hosted on Amazon S3 (`ap-south-1`).
+ **Fill Registration Form & Upload Image:** Entered test user details (`Prince Kumar` and `pradeep.test2026@gmail.com`), selected a profile picture (`photo.jpeg`), checked the confirmation box, and clicked **Create Account**.
+  **Verify End-to-End Submission:** Confirmed successful registration (**Registration Successful! User ID: 5**) and form reset, validating the full workflow across **API Gateway, Lambda, S3, RDS MySQL, and SNS**.
+
+
+
+
 
 
 
