@@ -53,6 +53,21 @@
 - Configure HTTP Methods: Set up POST with Lambda integration and OPTIONS with Mock integration (with authorization set to None and API key not required) to support registration requests and CORS preflight calls.
 - Verify Method Execution & ARN: Checked the /register POST method execution flow and confirmed the execution ARN the API Gateway console
 
+## 16. Amazon S3 Frontend Hosting & Bucket Policy
+
+<img width="1917" height="913" alt="53 S3 Static Website Hosting" src="https://github.com/user-attachments/assets/9d425af2-a323-48f3-a732-b51b1bdb81b8" />
+
+<img width="1917" height="915" alt="54 S3 Static Website Hosting" src="https://github.com/user-attachments/assets/6ea6552a-0b59-4c7f-88bc-09130df41b1e" />
+
+<img width="1917" height="913" alt="55 S3 bucket policy" src="https://github.com/user-attachments/assets/010f8604-30c3-437c-8194-35d3691deabe" />
+
+- Select Destination Bucket: Opened the upload wizard for the S3 bucket cloudapp-project4-website-files-2026 in the Mumbai (ap-south-1) region.
+- Upload Frontend Files: Uploaded 3 frontend files (index.html, script.js, and style.css, totaling 18.4 KB) under the Project -4-Frontend/ folder and verified that all uploads succeeded.
+- Configure Public Read Policy: Added a JSON bucket policy (PublicReadForWebsite) allowing s3:GetObject access ("Principal": "*") on the bucket objects to serve the hosted website files publicly.
+
+
+
+
 
 
 
