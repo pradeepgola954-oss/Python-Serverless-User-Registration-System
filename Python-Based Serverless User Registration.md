@@ -85,6 +85,16 @@
 - **Receive Registration Alert:** Received the automated email notification with the subject **PROJECT4 - New User Registration** from Amazon SNS in Gmail.
 - 2. **Verify Notification Details:** Confirmed that the email body displayed the registered user's name (**Prince Kumar**), email address (**pradeep.test2026@gmail.com**), and generated User ID (**5**).
 - **Confirm End-to-End Alert Delivery:** Validated that the AWS Lambda function successfully published the registration event to the **SNS topic** upon form submission.
+
+  ## 19. Amazon RDS MySQL Database Verification
+  
+  <img width="1902" height="1008" alt="60 Final-Test" src="https://github.com/user-attachments/assets/8de7579a-45e0-47eb-89eb-c042ed260dc4" />
+
+  - **Connect to RDS Instance:** Connected to the Amazon RDS MySQL database (**CloudApp_PROJECT4_DB1**) via the EC2 bastion host.
+  - **Query Users Table:** Executed the `SELECT * FROM users;` SQL query to inspect the stored registration records.
+  -  **Verify Stored Record & S3 Path:** Confirmed that the user record (**ID: 5**, **Name: Prince Kumar**, **Email: pradeep.test2026@gmail.com**), S3 profile image path (`s3://cloudapp-project4-profile-images-2026/profiles/...`), and timestamp (`created_at`) were accurately saved.
+
+
  
 
 
