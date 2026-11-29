@@ -73,9 +73,9 @@
 
 <img width="1917" height="958" alt="58 Final-Test" src="https://github.com/user-attachments/assets/faa62ffe-d1eb-47cd-8643-445ce8ddb14e" />
 
--**Access Hosted Frontend:** Opened the **Project4 — Python-Based Serverless Registration System** web interface hosted on Amazon S3 (`ap-south-1`).
- -**Fill Registration Form & Upload Image:** Entered test user details (`Prince Kumar` and `pradeep.test2026@gmail.com`), selected a profile picture (`photo.jpeg`), checked the confirmation box,   and clicked **Create Account**.
--**Verify End-to-End Submission:** Confirmed successful registration (**Registration Successful! User ID: 5**) and form reset, validating the full workflow across **API Gateway, Lambda, S3, RDS    MySQL, and SNS**.
+- **Access Hosted Frontend:** Opened the **Project4 — Python-Based Serverless Registration System** web interface hosted on Amazon S3 (`ap-south-1`).
+- **Fill Registration Form & Upload Image:** Entered test user details (`Prince Kumar` and `pradeep.test2026@gmail.com`), selected a profile picture (`photo.jpeg`), checked the confirmation box,   and clicked **Create Account**.
+- **Verify End-to-End Submission:** Confirmed successful registration (**Registration Successful! User ID: 5**) and form reset, validating the full workflow across **API Gateway, Lambda, S3, RDS    MySQL, and SNS**.
 
 
 
