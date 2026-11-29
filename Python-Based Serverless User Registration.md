@@ -29,6 +29,19 @@
 - Attached the Lambda Security Group to manage network traffic and enable secure communication with AWS resources.
 - Added Python code using PyMySQL, Base64, UUID, and OS libraries and configured Amazon S3 bucket and Amazon SNS Topic ARN for user registration, image uploads, database connectivity, and email notifications.
 
+## 14. AWS Secrets Manager
+
+<img width="1917" height="906" alt="47 Secrets Manager" src="https://github.com/user-attachments/assets/7fc1e01f-5e48-4182-979f-075fea16c109" />
+
+<img width="1917" height="907" alt="48 Secrets-Manager" src="https://github.com/user-attachments/assets/31b56e4e-5dd1-4159-b9a9-709e8153d7fe" />
+
+- Selected Credentials for Amazon RDS database in AWS Secrets Manager in the Mumbai (ap-south-1) region and entered the MySQL database credentials (admin username and password).
+- Configured encryption using the default AWS KMS key (aws/secretsmanager) for securing the stored credentials.
+- Created the secret named AWS-Secrets-Manager with the description Project4 RDS MySQL Database Credentials.
+- Verified the created secret details and ARN (arn:aws:secretsmanager:ap-south-1:368810794813:secret:AWS-Secrets-Manager-x52ZC4) in the Secrets Manager console.
+
+
+
 
 
 
