@@ -40,6 +40,22 @@
 - Created the secret named AWS-Secrets-Manager with the description Project4 RDS MySQL Database Credentials.
 - Verified the created secret details and ARN (arn:aws:secretsmanager:ap-south-1:368810794813:secret:AWS-Secrets-Manager-x52ZC4) in the Secrets Manager console.
 
+## 15. Amazon API Gateway Configuration
+
+<img width="1917" height="912" alt="50 APIs" src="https://github.com/user-attachments/assets/45a71809-9665-4de8-96ee-e29de1ac9cb5" />
+
+<img width="1917" height="911" alt="51 APIs" src="https://github.com/user-attachments/assets/55f0d1ec-4a9e-4ddc-882a-8611e0d934bc" />
+
+<img width="1917" height="915" alt="52 API" src="https://github.com/user-attachments/assets/43e7cdfe-79a5-4ab3-85e8-318bac6afef4" />
+
+- Create REST API: Created a Regional REST API named Project4-Registration-API (ID: uni5ede66l) in the Mumbai (ap-south-1) region for the serverless user registration system.
+- Create Resource Path: Added the /register resource path (Resource ID: ix70b4) under the API root (/).
+- Configure HTTP Methods: Set up POST with Lambda integration and OPTIONS with Mock integration (with authorization set to None and API key not required) to support registration requests and CORS preflight calls.
+- Verify Method Execution & ARN: Checked the /register POST method execution flow and confirmed the execution ARN the API Gateway console
+
+
+
+
 
 
 
