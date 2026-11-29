@@ -13,5 +13,26 @@
 - Received the AWS subscription confirmation email in Gmail and clicked Confirm subscription.
 - Verified the subscription status as Confirmed in the Amazon SNS console.
 
+## 13. AWS Lambda Function Configuration
+
+<img width="1917" height="910" alt="44 AWS Lambda" src="https://github.com/user-attachments/assets/eac8791d-b00c-4a18-b4e7-9fe4251db75a" />
+
+<img width="1917" height="920" alt="45 Lambda to VPC  Connect" src="https://github.com/user-attachments/assets/6c9a1b67-0683-4255-aec8-fdba8552f2b2" />
+
+<img width="1911" height="911" alt="46 Lambda" src="https://github.com/user-attachments/assets/78b0f51b-6d68-4bc7-955c-7bc6d5fe5ba6" />
+
+<img width="1917" height="906" alt="49 Lambda Test" src="https://github.com/user-attachments/assets/69179009-6be1-4658-96b4-b47476c11831" />
+
+- Created an AWS Lambda function named Project4-AWS-Lambda using the Python 3.15 runtime in the Mumbai (ap-south-1) region.
+- Configured VPC connectivity by connecting the Lambda function to a custom VPC (192.168.0.0/24).
+- Selected two private subnets across Availability Zones (ap-south-1a and ap-south-1b) for secure network connectivity.
+- Attached the Lambda Security Group to manage network traffic and enable secure communication with AWS resources.
+- Added Python code using PyMySQL, Base64, UUID, and OS libraries and configured Amazon S3 bucket and Amazon SNS Topic ARN for user registration, image uploads, database connectivity, and email notifications.
+
+
+
+
+
+
 
 
